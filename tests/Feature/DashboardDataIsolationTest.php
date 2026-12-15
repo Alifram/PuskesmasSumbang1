@@ -88,15 +88,16 @@ class DashboardDataIsolationTest extends TestCase
             'aktif' => true,
         ]);
         
+
         Balita::create([
             'ibu_wali_id' => $ibuB->id,
             'nama' => 'Anak Mawar',
-            'jenis_kelamin' => 'P',
-            'tanggal_lahir' => '2025-02-01',
+@@ -96,91 +96,91 @@
             'kelas_id' => $kelasB->id,
             'aktif' => true,
         ]);
         
+
         Balita::create([
             'ibu_wali_id' => $ibuB->id,
             'nama' => 'Anak Kelas Silang',
